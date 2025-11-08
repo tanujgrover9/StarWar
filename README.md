@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+# 🌌 Star Wars Characters Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and visually immersive **React + TypeScript** web application that displays characters from the **Star Wars** universe using the [SWAPI](https://swapi.dev) API.  
+The project emphasizes UI aesthetics, interactivity, and user experience through cinematic visuals and smooth data handling.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Getting Started
 
-## React Compiler
+### 1. Clone the Repository
+```bash
+git clone https://github.com/your-username/star-wars-explorer.git
+cd star-wars-explorer
+2. Install Dependencies
+bash
+Copy code
+npm install
+3. Run the Development Server
+bash
+Copy code
+npm run dev
+4. Open the App
+Visit:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+arduino
+Copy code
+http://localhost:5173
+✨ Features
+Dynamic Character Listing: Fetches Star Wars characters from the SWAPI API with pagination.
 
-## Expanding the ESLint configuration
+Search & Filtering:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Search characters by name.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Filter by homeworld and species.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Filters persist across all pages.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+One-click Reset Filters functionality.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Character Modal: Displays detailed information on selected characters in a modal.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Cinematic UI Design:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Hero banner with gradient overlays and smooth animations.
+
+Glassmorphism-inspired search and filter panel.
+
+Star Jedi font applied across the website for authentic Star Wars styling.
+
+Pagination: Simple and intuitive page navigation.
+
+Responsive Design: Fully optimized for mobile, tablet, and desktop.
+
+Loading & Error States: Smooth fallback UI during API requests.
+
+🧠 Technical Overview
+Frontend: React, TypeScript, TailwindCSS
+
+API: SWAPI (Star Wars API)
+
+Icons: Lucide React
+
+Styling: Tailwind utility classes with gradient backgrounds and glass effects.
+
+State Management: React Hooks and Context API.
+
+Font: Custom Star Jedi font for a cinematic theme.
+
+⚙️ Design Choices & Trade-offs
+Local Filtering: Implemented on the client side for instant responsiveness, trading off full server accuracy for faster user experience.
+
+Minimal Dependencies: Chose not to use Redux or Zustand to keep the project lightweight and maintainable.
+
+Cinematic Focus: Prioritized aesthetic fidelity to the Star Wars theme — animated gradients, soft glows, and custom typography.

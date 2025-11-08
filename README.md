@@ -9,7 +9,7 @@ The project emphasizes UI aesthetics, interactivity, and user experience through
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/star-wars-explorer.git
+git clone https://github.com/tanujgrover9/StarWar
 cd star-wars-explorer
 2. Install Dependencies
 bash
@@ -54,7 +54,8 @@ Responsive Design: Fully optimized for mobile, tablet, and desktop.
 
 Loading & Error States: Smooth fallback UI during API requests.
 
-🧠 Technical Overview
+#Technical Overview
+
 Frontend: React, TypeScript, TailwindCSS
 
 API: SWAPI (Star Wars API)
@@ -70,6 +71,6 @@ Font: Custom Star Jedi font for a cinematic theme.
 ⚙️ Design Choices & Trade-offs
 Local Filtering: Implemented on the client side for instant responsiveness, trading off full server accuracy for faster user experience.
 
-Minimal Dependencies: Chose not to use Redux or Zustand to keep the project lightweight and maintainable.
+Minimal Dependencies: Choose not to use Redux or Zustand to keep the project lightweight and maintainable.
 
 Cinematic Focus: Prioritized aesthetic fidelity to the Star Wars theme — animated gradients, soft glows, and custom typography.
